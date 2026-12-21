@@ -38,7 +38,7 @@
       }
     },
     {
-      "description": "Read. Adopted.",
+      "description": "Read. Adopted. (Page 5.)",
       "date": "2026-12-07",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -129,7 +129,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T19:28:09Z",
+    "logs_latest_update": "2026-12-21T16:49:00Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
       "checked_at": "2026-12-08T19:49:06.831768Z"

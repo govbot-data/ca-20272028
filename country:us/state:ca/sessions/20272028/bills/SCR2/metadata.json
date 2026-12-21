@@ -45,7 +45,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 39. Noes 0.) Ordered to the Assembly.",
+      "description": "Read. Adopted. (Ayes 39. Noes 0. Page 12.) Ordered to the Assembly.",
       "date": "2026-12-07",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -69,7 +69,7 @@
       }
     },
     {
-      "description": "Read. Adopted. Ordered to the Senate.",
+      "description": "Read. Adopted. (Ayes 76. Noes 0. Page 74.) Ordered to the Senate.",
       "date": "2026-12-07",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -92,6 +92,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-08T19:28:09Z"
+      }
+    },
+    {
+      "description": "Enrolled and filed with the Secretary of State at 2 p.m.",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-21T16:48:59Z"
       }
     }
   ],
@@ -172,7 +184,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T22:18:23Z",
+    "logs_latest_update": "2026-12-21T16:48:59Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
       "checked_at": "2026-12-09T22:44:30.996731Z"
