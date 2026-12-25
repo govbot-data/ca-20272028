@@ -104,7 +104,8 @@
     "logs_latest_update": "2026-12-09T22:18:23Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
-      "checked_at": "2026-12-09T22:30:18.181093Z"
+      "checked_at": "2026-12-25T14:51:29.774813Z",
+      "from_logs_update": "2026-12-09T22:18:23Z"
     }
   }
 }
