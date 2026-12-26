@@ -113,7 +113,8 @@
     "logs_latest_update": "2026-12-10T23:59:00Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
-      "checked_at": "2026-12-11T00:06:10.758792Z"
+      "checked_at": "2026-12-26T14:12:20.579826Z",
+      "from_logs_update": "2026-12-10T23:59:00Z"
     }
   }
 }
