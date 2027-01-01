@@ -1,82 +1,1826 @@
 [
   {
-    "bill_id": "AB235",
+    "bill_id": "AB1",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB235/metadata.json"
+    "checked_at": "2026-12-25T15:18:12.589842Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB1/metadata.json"
   },
   {
-    "bill_id": "AB237",
+    "bill_id": "AB10",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB237/metadata.json"
+    "checked_at": "2026-12-25T14:49:43.717403Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB10/metadata.json"
   },
   {
-    "bill_id": "SB45",
+    "bill_id": "AB100",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB45/metadata.json"
+    "checked_at": "2026-12-21T17:39:51.346530Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB100/metadata.json"
   },
   {
-    "bill_id": "AB70",
+    "bill_id": "AB101",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB70/metadata.json"
+    "checked_at": "2026-12-21T18:06:38.981508Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB101/metadata.json"
   },
   {
-    "bill_id": "ACR7",
+    "bill_id": "AB102",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACR7/metadata.json"
+    "checked_at": "2026-12-21T17:23:14.759668Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB102/metadata.json"
   },
   {
-    "bill_id": "AB236",
+    "bill_id": "AB103",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB236/metadata.json"
+    "checked_at": "2026-12-21T17:06:16.609397Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB103/metadata.json"
   },
   {
-    "bill_id": "ACR6",
+    "bill_id": "AB104",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACR6/metadata.json"
+    "checked_at": "2026-12-21T17:44:17.674278Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB104/metadata.json"
   },
   {
-    "bill_id": "AB71",
+    "bill_id": "AB105",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB71/metadata.json"
+    "checked_at": "2026-12-21T18:02:15.306444Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB105/metadata.json"
   },
   {
-    "bill_id": "AB72",
+    "bill_id": "AB106",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB72/metadata.json"
+    "checked_at": "2026-12-21T17:40:49.043182Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB106/metadata.json"
   },
   {
-    "bill_id": "AB238",
+    "bill_id": "AB107",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB238/metadata.json"
+    "checked_at": "2026-12-21T17:19:15.775231Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB107/metadata.json"
+  },
+  {
+    "bill_id": "AB108",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:22:48.246796Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB108/metadata.json"
+  },
+  {
+    "bill_id": "AB109",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:56:46.094647Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB109/metadata.json"
+  },
+  {
+    "bill_id": "AB11",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:11:35.827283Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB11/metadata.json"
+  },
+  {
+    "bill_id": "AB110",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:04:54.752122Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB110/metadata.json"
+  },
+  {
+    "bill_id": "AB111",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:43:50.198392Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB111/metadata.json"
+  },
+  {
+    "bill_id": "AB112",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:50:31.049104Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB112/metadata.json"
+  },
+  {
+    "bill_id": "AB113",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:53:38.450163Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB113/metadata.json"
+  },
+  {
+    "bill_id": "AB114",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:23:39.635115Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB114/metadata.json"
+  },
+  {
+    "bill_id": "AB115",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:18:24.751336Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB115/metadata.json"
+  },
+  {
+    "bill_id": "AB116",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:22:22.253923Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB116/metadata.json"
+  },
+  {
+    "bill_id": "AB117",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:05:20.635319Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB117/metadata.json"
+  },
+  {
+    "bill_id": "AB118",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:07:06.722202Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB118/metadata.json"
+  },
+  {
+    "bill_id": "AB119",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:04:01.867082Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB119/metadata.json"
+  },
+  {
+    "bill_id": "AB12",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:58:29.866483Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB12/metadata.json"
+  },
+  {
+    "bill_id": "AB120",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:53:12.518400Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB120/metadata.json"
+  },
+  {
+    "bill_id": "AB121",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:58:34.382461Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB121/metadata.json"
+  },
+  {
+    "bill_id": "AB122",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:38:59.545765Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB122/metadata.json"
+  },
+  {
+    "bill_id": "AB123",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:20:14.623066Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB123/metadata.json"
+  },
+  {
+    "bill_id": "AB124",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:28:02.650526Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB124/metadata.json"
+  },
+  {
+    "bill_id": "AB125",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:29:06.625627Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB125/metadata.json"
+  },
+  {
+    "bill_id": "AB126",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:30:26.805963Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB126/metadata.json"
+  },
+  {
+    "bill_id": "AB127",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:07:33.686677Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB127/metadata.json"
+  },
+  {
+    "bill_id": "AB128",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:39:26.093898Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB128/metadata.json"
+  },
+  {
+    "bill_id": "AB129",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:08:15.869532Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB129/metadata.json"
+  },
+  {
+    "bill_id": "AB13",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:06:43.137401Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB13/metadata.json"
+  },
+  {
+    "bill_id": "AB130",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:07:49.742320Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB130/metadata.json"
+  },
+  {
+    "bill_id": "AB131",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:53:14.030620Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB131/metadata.json"
+  },
+  {
+    "bill_id": "AB132",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:55:52.506344Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB132/metadata.json"
+  },
+  {
+    "bill_id": "AB133",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:57:14.073842Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB133/metadata.json"
+  },
+  {
+    "bill_id": "AB134",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:20:41.287873Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB134/metadata.json"
+  },
+  {
+    "bill_id": "AB135",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:01:21.983440Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB135/metadata.json"
+  },
+  {
+    "bill_id": "AB136",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:00:55.109083Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB136/metadata.json"
+  },
+  {
+    "bill_id": "AB137",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:48:17.519617Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB137/metadata.json"
+  },
+  {
+    "bill_id": "AB138",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:21:30.894220Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB138/metadata.json"
+  },
+  {
+    "bill_id": "AB139",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:03:43.075224Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB139/metadata.json"
+  },
+  {
+    "bill_id": "AB14",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:48:50.255507Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB14/metadata.json"
+  },
+  {
+    "bill_id": "AB140",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:59:54.908237Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB140/metadata.json"
+  },
+  {
+    "bill_id": "AB141",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:10:25.947113Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB141/metadata.json"
+  },
+  {
+    "bill_id": "AB142",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:38:29.874010Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB142/metadata.json"
+  },
+  {
+    "bill_id": "AB143",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:05:00.922656Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB143/metadata.json"
+  },
+  {
+    "bill_id": "AB144",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:06:15.915321Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB144/metadata.json"
+  },
+  {
+    "bill_id": "AB145",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:37:09.603572Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB145/metadata.json"
+  },
+  {
+    "bill_id": "AB146",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:54:06.610697Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB146/metadata.json"
+  },
+  {
+    "bill_id": "AB147",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:01:48.666009Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB147/metadata.json"
+  },
+  {
+    "bill_id": "AB148",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:50:07.552706Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB148/metadata.json"
+  },
+  {
+    "bill_id": "AB149",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:45:39.063662Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB149/metadata.json"
+  },
+  {
+    "bill_id": "AB15",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:15:58.061819Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB15/metadata.json"
+  },
+  {
+    "bill_id": "AB150",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:58:37.285495Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB150/metadata.json"
+  },
+  {
+    "bill_id": "AB151",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:31:42.923970Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB151/metadata.json"
+  },
+  {
+    "bill_id": "AB152",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:50:59.609841Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB152/metadata.json"
+  },
+  {
+    "bill_id": "AB153",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:50:58.459250Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB153/metadata.json"
+  },
+  {
+    "bill_id": "AB154",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:16:10.976730Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB154/metadata.json"
+  },
+  {
+    "bill_id": "AB155",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:15:43.719232Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB155/metadata.json"
+  },
+  {
+    "bill_id": "AB156",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:27:34.599672Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB156/metadata.json"
+  },
+  {
+    "bill_id": "AB157",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:17:58.193220Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB157/metadata.json"
+  },
+  {
+    "bill_id": "AB158",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:33:30.095296Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB158/metadata.json"
+  },
+  {
+    "bill_id": "AB159",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:09:07.541586Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB159/metadata.json"
+  },
+  {
+    "bill_id": "AB16",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:53:15.442317Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB16/metadata.json"
+  },
+  {
+    "bill_id": "AB160",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:32:11.307531Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB160/metadata.json"
+  },
+  {
+    "bill_id": "AB161",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:59:07.041639Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB161/metadata.json"
+  },
+  {
+    "bill_id": "AB162",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:08:25.613246Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB162/metadata.json"
+  },
+  {
+    "bill_id": "AB163",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:51:53.197274Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB163/metadata.json"
+  },
+  {
+    "bill_id": "AB164",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:27:07.970628Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB164/metadata.json"
+  },
+  {
+    "bill_id": "AB165",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:55:21.933136Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB165/metadata.json"
+  },
+  {
+    "bill_id": "AB166",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:01:57.195357Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB166/metadata.json"
+  },
+  {
+    "bill_id": "AB167",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:49:37.256570Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB167/metadata.json"
+  },
+  {
+    "bill_id": "AB168",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:59:00.184690Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB168/metadata.json"
+  },
+  {
+    "bill_id": "AB169",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:24:59.188818Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB169/metadata.json"
+  },
+  {
+    "bill_id": "AB17",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:12:57.575943Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB17/metadata.json"
+  },
+  {
+    "bill_id": "AB170",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:56:44.599985Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB170/metadata.json"
+  },
+  {
+    "bill_id": "AB171",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:25:24.187914Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB171/metadata.json"
+  },
+  {
+    "bill_id": "AB172",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:14:25.915168Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB172/metadata.json"
+  },
+  {
+    "bill_id": "AB173",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:59:33.330617Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB173/metadata.json"
+  },
+  {
+    "bill_id": "AB174",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:54:07.870938Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB174/metadata.json"
+  },
+  {
+    "bill_id": "AB175",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:46:32.334086Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB175/metadata.json"
+  },
+  {
+    "bill_id": "AB176",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:57:13.610831Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB176/metadata.json"
+  },
+  {
+    "bill_id": "AB177",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:46:02.344585Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB177/metadata.json"
+  },
+  {
+    "bill_id": "AB178",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:59:25.792889Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB178/metadata.json"
+  },
+  {
+    "bill_id": "AB179",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:15:18.891717Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB179/metadata.json"
+  },
+  {
+    "bill_id": "AB18",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:09:23.610488Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB18/metadata.json"
+  },
+  {
+    "bill_id": "AB180",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:43:25.068338Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB180/metadata.json"
+  },
+  {
+    "bill_id": "AB181",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:04:34.715422Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB181/metadata.json"
+  },
+  {
+    "bill_id": "AB182",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:54:58.578023Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB182/metadata.json"
+  },
+  {
+    "bill_id": "AB183",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:09:19.502971Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB183/metadata.json"
+  },
+  {
+    "bill_id": "AB184",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:42:35.954814Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB184/metadata.json"
+  },
+  {
+    "bill_id": "AB185",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:00:29.177789Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB185/metadata.json"
+  },
+  {
+    "bill_id": "AB186",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:55:28.594805Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB186/metadata.json"
+  },
+  {
+    "bill_id": "AB187",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:42:08.205258Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB187/metadata.json"
+  },
+  {
+    "bill_id": "AB188",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:14:51.894959Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB188/metadata.json"
+  },
+  {
+    "bill_id": "AB189",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:19:45.847497Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB189/metadata.json"
+  },
+  {
+    "bill_id": "AB19",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:58:06.291910Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB19/metadata.json"
+  },
+  {
+    "bill_id": "AB190",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:29:58.893769Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB190/metadata.json"
+  },
+  {
+    "bill_id": "AB191",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:05:25.632827Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB191/metadata.json"
+  },
+  {
+    "bill_id": "AB192",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:47:51.232621Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB192/metadata.json"
+  },
+  {
+    "bill_id": "AB193",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:05:50.891649Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB193/metadata.json"
+  },
+  {
+    "bill_id": "AB194",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:34:26.122485Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB194/metadata.json"
+  },
+  {
+    "bill_id": "AB195",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:51:26.602832Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB195/metadata.json"
+  },
+  {
+    "bill_id": "AB196",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:17:03.601558Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB196/metadata.json"
+  },
+  {
+    "bill_id": "AB197",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:30:51.320497Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB197/metadata.json"
+  },
+  {
+    "bill_id": "AB198",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:42:59.666422Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB198/metadata.json"
+  },
+  {
+    "bill_id": "AB199",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:52:20.611504Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB199/metadata.json"
+  },
+  {
+    "bill_id": "AB2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:01:06.605085Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB2/metadata.json"
+  },
+  {
+    "bill_id": "AB20",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:13:48.408018Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB20/metadata.json"
+  },
+  {
+    "bill_id": "AB200",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:26:42.677277Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB200/metadata.json"
+  },
+  {
+    "bill_id": "AB201",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:56:17.959968Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB201/metadata.json"
+  },
+  {
+    "bill_id": "AB202",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:03:05.617710Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB202/metadata.json"
+  },
+  {
+    "bill_id": "AB203",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:54:34.419404Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB203/metadata.json"
+  },
+  {
+    "bill_id": "AB204",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:57:38.969715Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB204/metadata.json"
+  },
+  {
+    "bill_id": "AB205",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:44:45.370867Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB205/metadata.json"
+  },
+  {
+    "bill_id": "AB206",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:14:00.063119Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB206/metadata.json"
+  },
+  {
+    "bill_id": "AB207",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:32:35.568074Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB207/metadata.json"
+  },
+  {
+    "bill_id": "AB208",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:16:38.548652Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB208/metadata.json"
+  },
+  {
+    "bill_id": "AB209",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:41:39.884658Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB209/metadata.json"
+  },
+  {
+    "bill_id": "AB21",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:51:29.774813Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB21/metadata.json"
+  },
+  {
+    "bill_id": "AB210",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:56:20.308565Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB210/metadata.json"
+  },
+  {
+    "bill_id": "AB211",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:58:06.304261Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB211/metadata.json"
+  },
+  {
+    "bill_id": "AB212",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:55:00.254797Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB212/metadata.json"
+  },
+  {
+    "bill_id": "AB213",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:53:40.055990Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB213/metadata.json"
+  },
+  {
+    "bill_id": "AB214",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:31:20.064442Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB214/metadata.json"
+  },
+  {
+    "bill_id": "AB215",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:50:04.596974Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB215/metadata.json"
+  },
+  {
+    "bill_id": "AB216",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:02:38.618928Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB216/metadata.json"
+  },
+  {
+    "bill_id": "AB217",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:03:36.313413Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB217/metadata.json"
+  },
+  {
+    "bill_id": "AB218",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:18:48.345518Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB218/metadata.json"
+  },
+  {
+    "bill_id": "AB219",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:09:59.685254Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB219/metadata.json"
+  },
+  {
+    "bill_id": "AB22",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:52:49.082603Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB22/metadata.json"
+  },
+  {
+    "bill_id": "AB220",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:35:47.810376Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB220/metadata.json"
+  },
+  {
+    "bill_id": "AB221",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:00:21.053890Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB221/metadata.json"
+  },
+  {
+    "bill_id": "AB222",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:13:06.009667Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB222/metadata.json"
+  },
+  {
+    "bill_id": "AB223",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:41:13.096662Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB223/metadata.json"
+  },
+  {
+    "bill_id": "AB224",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:09:35.119363Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB224/metadata.json"
+  },
+  {
+    "bill_id": "AB225",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:55:49.928964Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB225/metadata.json"
+  },
+  {
+    "bill_id": "AB226",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:35:18.985661Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB226/metadata.json"
+  },
+  {
+    "bill_id": "AB227",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:05:47.960860Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB227/metadata.json"
+  },
+  {
+    "bill_id": "AB228",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:04:28.771793Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB228/metadata.json"
+  },
+  {
+    "bill_id": "AB229",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:00:01.153699Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB229/metadata.json"
+  },
+  {
+    "bill_id": "AB23",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:53:43.717309Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB23/metadata.json"
+  },
+  {
+    "bill_id": "AB230",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:11:18.787761Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB230/metadata.json"
+  },
+  {
+    "bill_id": "AB231",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:34:52.772321Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB231/metadata.json"
+  },
+  {
+    "bill_id": "AB232",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:57:40.916450Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB232/metadata.json"
+  },
+  {
+    "bill_id": "AB233",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:24:03.532800Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB233/metadata.json"
   },
   {
     "bill_id": "AB234",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB234/metadata.json"
+    "checked_at": "2026-12-28T17:46:36.734647Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB234/metadata.json"
   },
   {
-    "bill_id": "AB76",
+    "bill_id": "AB235",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB76/metadata.json"
+    "checked_at": "2026-12-28T17:42:19.045189Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB235/metadata.json"
   },
   {
-    "bill_id": "AB73",
+    "bill_id": "AB236",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB73/metadata.json"
+    "checked_at": "2026-12-28T17:44:28.255575Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB236/metadata.json"
   },
   {
-    "bill_id": "AB74",
+    "bill_id": "AB237",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB74/metadata.json"
+    "checked_at": "2026-12-28T17:42:46.795297Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB237/metadata.json"
   },
   {
-    "bill_id": "AB75",
+    "bill_id": "AB238",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB75/metadata.json"
+    "checked_at": "2026-12-28T17:46:11.746642Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB238/metadata.json"
   },
   {
     "bill_id": "AB239",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB239/metadata.json"
+    "checked_at": "2026-12-28T17:48:50.413695Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB239/metadata.json"
+  },
+  {
+    "bill_id": "AB24",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:45:17.028544Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB24/metadata.json"
+  },
+  {
+    "bill_id": "AB25",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:15:06.700843Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB25/metadata.json"
+  },
+  {
+    "bill_id": "AB26",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:14:40.572036Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB26/metadata.json"
+  },
+  {
+    "bill_id": "AB27",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:09:50.872308Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB27/metadata.json"
+  },
+  {
+    "bill_id": "AB28",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:10:41.193378Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB28/metadata.json"
+  },
+  {
+    "bill_id": "AB29",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:04:08.009471Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB29/metadata.json"
+  },
+  {
+    "bill_id": "AB3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:03:42.385232Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB3/metadata.json"
+  },
+  {
+    "bill_id": "AB30",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:55:59.681916Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB30/metadata.json"
+  },
+  {
+    "bill_id": "AB31",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:43:06.174900Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB31/metadata.json"
+  },
+  {
+    "bill_id": "AB32",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:49:18.349635Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB32/metadata.json"
+  },
+  {
+    "bill_id": "AB33",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:20:21.449819Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB33/metadata.json"
+  },
+  {
+    "bill_id": "AB34",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:04:34.402362Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB34/metadata.json"
+  },
+  {
+    "bill_id": "AB35",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:19:02.596246Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB35/metadata.json"
+  },
+  {
+    "bill_id": "AB36",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:17:16.911348Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB36/metadata.json"
+  },
+  {
+    "bill_id": "AB37",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:07:08.124271Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB37/metadata.json"
+  },
+  {
+    "bill_id": "AB38",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:44:54.087443Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB38/metadata.json"
+  },
+  {
+    "bill_id": "AB39",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:14:15.448254Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB39/metadata.json"
+  },
+  {
+    "bill_id": "AB4",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:02:53.076196Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB4/metadata.json"
+  },
+  {
+    "bill_id": "AB40",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:01:33.276350Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB40/metadata.json"
+  },
+  {
+    "bill_id": "AB41",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:48:26.416906Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB41/metadata.json"
+  },
+  {
+    "bill_id": "AB42",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:58:55.567891Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB42/metadata.json"
+  },
+  {
+    "bill_id": "AB43",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:08:57.529465Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB43/metadata.json"
+  },
+  {
+    "bill_id": "AB44",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:50:38.989780Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB44/metadata.json"
+  },
+  {
+    "bill_id": "AB45",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:03:17.402701Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB45/metadata.json"
+  },
+  {
+    "bill_id": "AB46",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:55:03.725971Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB46/metadata.json"
+  },
+  {
+    "bill_id": "AB47",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:59:21.645782Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB47/metadata.json"
+  },
+  {
+    "bill_id": "AB48",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:18:39.350961Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB48/metadata.json"
+  },
+  {
+    "bill_id": "AB49",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:44:28.481154Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB49/metadata.json"
+  },
+  {
+    "bill_id": "AB5",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:56:27.059406Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB5/metadata.json"
+  },
+  {
+    "bill_id": "AB50",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:43:59.275665Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB50/metadata.json"
+  },
+  {
+    "bill_id": "AB51",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:02:25.950472Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB51/metadata.json"
+  },
+  {
+    "bill_id": "AB52",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:46:38.606886Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB52/metadata.json"
+  },
+  {
+    "bill_id": "AB53",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:11:27.465412Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB53/metadata.json"
+  },
+  {
+    "bill_id": "AB54",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:07:48.033283Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB54/metadata.json"
+  },
+  {
+    "bill_id": "AB55",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:08:43.520514Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB55/metadata.json"
+  },
+  {
+    "bill_id": "AB56",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:09:10.409472Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB56/metadata.json"
+  },
+  {
+    "bill_id": "AB57",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:09:38.039333Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB57/metadata.json"
+  },
+  {
+    "bill_id": "AB58",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:12:45.366559Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB58/metadata.json"
+  },
+  {
+    "bill_id": "AB59",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:10:34.102716Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB59/metadata.json"
+  },
+  {
+    "bill_id": "AB6",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:00:37.381161Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB6/metadata.json"
+  },
+  {
+    "bill_id": "AB60",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:11:01.160344Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB60/metadata.json"
+  },
+  {
+    "bill_id": "AB61",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:27:24.129158Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB61/metadata.json"
+  },
+  {
+    "bill_id": "AB62",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:28:42.572918Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB62/metadata.json"
+  },
+  {
+    "bill_id": "AB63",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:26:58.156477Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB63/metadata.json"
+  },
+  {
+    "bill_id": "AB64",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:29:08.868957Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB64/metadata.json"
+  },
+  {
+    "bill_id": "AB65",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:30:05.264571Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB65/metadata.json"
+  },
+  {
+    "bill_id": "AB66",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:29:35.760113Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB66/metadata.json"
+  },
+  {
+    "bill_id": "AB67",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:26:32.356207Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB67/metadata.json"
+  },
+  {
+    "bill_id": "AB68",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:28:16.086365Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB68/metadata.json"
+  },
+  {
+    "bill_id": "AB69",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:26:06.607177Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB69/metadata.json"
+  },
+  {
+    "bill_id": "AB7",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:13:21.904870Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB7/metadata.json"
+  },
+  {
+    "bill_id": "AB70",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:43:39.080793Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB70/metadata.json"
+  },
+  {
+    "bill_id": "AB71",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:45:18.505451Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB71/metadata.json"
+  },
+  {
+    "bill_id": "AB72",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:45:45.194086Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB72/metadata.json"
+  },
+  {
+    "bill_id": "AB73",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:47:29.233997Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB73/metadata.json"
+  },
+  {
+    "bill_id": "AB74",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:47:56.606543Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB74/metadata.json"
+  },
+  {
+    "bill_id": "AB75",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:48:22.187965Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB75/metadata.json"
+  },
+  {
+    "bill_id": "AB76",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:47:02.710313Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB76/metadata.json"
+  },
+  {
+    "bill_id": "AB77",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:02:49.399267Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB77/metadata.json"
+  },
+  {
+    "bill_id": "AB78",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:08:41.032717Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB78/metadata.json"
+  },
+  {
+    "bill_id": "AB79",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:33:57.984459Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB79/metadata.json"
+  },
+  {
+    "bill_id": "AB8",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:19:54.465592Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB8/metadata.json"
+  },
+  {
+    "bill_id": "AB80",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:47:23.511904Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB80/metadata.json"
+  },
+  {
+    "bill_id": "AB81",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:40:22.051095Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB81/metadata.json"
+  },
+  {
+    "bill_id": "AB82",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:04:07.263533Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB82/metadata.json"
+  },
+  {
+    "bill_id": "AB83",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:46:57.415513Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB83/metadata.json"
+  },
+  {
+    "bill_id": "AB84",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:36:41.237997Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB84/metadata.json"
+  },
+  {
+    "bill_id": "AB85",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:21:57.071616Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB85/metadata.json"
+  },
+  {
+    "bill_id": "AB86",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:45:11.488201Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB86/metadata.json"
+  },
+  {
+    "bill_id": "AB87",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:03:16.437211Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB87/metadata.json"
+  },
+  {
+    "bill_id": "AB88",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:13:34.256235Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB88/metadata.json"
+  },
+  {
+    "bill_id": "AB89",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:48:43.547769Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB89/metadata.json"
+  },
+  {
+    "bill_id": "AB9",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:51:04.013414Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB9/metadata.json"
+  },
+  {
+    "bill_id": "AB90",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:29:33.490449Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB90/metadata.json"
+  },
+  {
+    "bill_id": "AB91",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:49:37.931796Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB91/metadata.json"
+  },
+  {
+    "bill_id": "AB92",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:58:08.614150Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB92/metadata.json"
+  },
+  {
+    "bill_id": "AB93",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:51:27.391073Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB93/metadata.json"
+  },
+  {
+    "bill_id": "AB94",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T18:08:00.705197Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB94/metadata.json"
+  },
+  {
+    "bill_id": "AB95",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:52:47.407368Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB95/metadata.json"
+  },
+  {
+    "bill_id": "AB96",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T16:54:33.237614Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB96/metadata.json"
+  },
+  {
+    "bill_id": "AB97",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:21:06.166891Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB97/metadata.json"
+  },
+  {
+    "bill_id": "AB98",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:24:31.300648Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB98/metadata.json"
+  },
+  {
+    "bill_id": "AB99",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:26:15.095685Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/AB99/metadata.json"
+  },
+  {
+    "bill_id": "ACA1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:51:29.591738Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACA1/metadata.json"
+  },
+  {
+    "bill_id": "ACR1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:50:36.061227Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR1/metadata.json"
+  },
+  {
+    "bill_id": "ACR2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:50:10.077283Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR2/metadata.json"
+  },
+  {
+    "bill_id": "ACR3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:49:17.273033Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR3/metadata.json"
+  },
+  {
+    "bill_id": "ACR4",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:10:04.203689Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR4/metadata.json"
+  },
+  {
+    "bill_id": "ACR5",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:08:14.744692Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR5/metadata.json"
+  },
+  {
+    "bill_id": "ACR6",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:44:54.239098Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR6/metadata.json"
+  },
+  {
+    "bill_id": "ACR7",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:44:05.012665Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/ACR7/metadata.json"
+  },
+  {
+    "bill_id": "HR1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:51:56.091462Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/HR1/metadata.json"
+  },
+  {
+    "bill_id": "HR2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:49:42.070684Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/HR2/metadata.json"
+  },
+  {
+    "bill_id": "HR3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:51:04.073614Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/HR3/metadata.json"
+  },
+  {
+    "bill_id": "SB1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:50:12.222105Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB1/metadata.json"
+  },
+  {
+    "bill_id": "SB10",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:42:38.232350Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB10/metadata.json"
+  },
+  {
+    "bill_id": "SB11",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:59:46.632527Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB11/metadata.json"
+  },
+  {
+    "bill_id": "SB12",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:54:12.009148Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB12/metadata.json"
+  },
+  {
+    "bill_id": "SB13",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:55:31.818037Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB13/metadata.json"
+  },
+  {
+    "bill_id": "SB14",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:56:52.686390Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB14/metadata.json"
+  },
+  {
+    "bill_id": "SB15",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:16:49.901733Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB15/metadata.json"
+  },
+  {
+    "bill_id": "SB16",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:47:04.571014Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB16/metadata.json"
+  },
+  {
+    "bill_id": "SB17",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:04:57.370541Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB17/metadata.json"
+  },
+  {
+    "bill_id": "SB18",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:19:27.559299Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB18/metadata.json"
+  },
+  {
+    "bill_id": "SB19",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:08:28.483747Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB19/metadata.json"
+  },
+  {
+    "bill_id": "SB2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:12:03.580654Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB2/metadata.json"
+  },
+  {
+    "bill_id": "SB20",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:47:30.485789Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB20/metadata.json"
+  },
+  {
+    "bill_id": "SB21",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:05:49.027738Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB21/metadata.json"
+  },
+  {
+    "bill_id": "SB22",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:06:16.892923Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB22/metadata.json"
+  },
+  {
+    "bill_id": "SB23",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:57:19.060050Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB23/metadata.json"
+  },
+  {
+    "bill_id": "SB24",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:52:21.989122Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB24/metadata.json"
+  },
+  {
+    "bill_id": "SB25",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:05:24.134508Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB25/metadata.json"
+  },
+  {
+    "bill_id": "SB26",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:01:58.768095Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB26/metadata.json"
+  },
+  {
+    "bill_id": "SB27",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:17:45.521613Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB27/metadata.json"
+  },
+  {
+    "bill_id": "SB28",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:12:30.407535Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB28/metadata.json"
+  },
+  {
+    "bill_id": "SB29",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:07:32.931122Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB29/metadata.json"
+  },
+  {
+    "bill_id": "SB3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:46:12.506260Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB3/metadata.json"
+  },
+  {
+    "bill_id": "SB30",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:15:31.982317Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB30/metadata.json"
+  },
+  {
+    "bill_id": "SB31",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:45:44.844413Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB31/metadata.json"
+  },
+  {
+    "bill_id": "SB32",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:08:00.688212Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB32/metadata.json"
+  },
+  {
+    "bill_id": "SB33",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:43:33.984363Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB33/metadata.json"
+  },
+  {
+    "bill_id": "SB34",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:57:41.904046Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB34/metadata.json"
+  },
+  {
+    "bill_id": "SB35",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:11:07.671845Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB35/metadata.json"
+  },
+  {
+    "bill_id": "SB36",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:07:21.183701Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB36/metadata.json"
+  },
+  {
+    "bill_id": "SB37",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:13:12.778099Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB37/metadata.json"
+  },
+  {
+    "bill_id": "SB38",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:11:54.591371Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB38/metadata.json"
+  },
+  {
+    "bill_id": "SB39",
+    "reason": "download_failed",
+    "checked_at": "2026-12-26T14:12:20.579826Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB39/metadata.json"
+  },
+  {
+    "bill_id": "SB4",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:51:57.785538Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB4/metadata.json"
+  },
+  {
+    "bill_id": "SB40",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:25:40.102085Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB40/metadata.json"
+  },
+  {
+    "bill_id": "SB41",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:33:03.795639Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB41/metadata.json"
+  },
+  {
+    "bill_id": "SB42",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:38:02.897635Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB42/metadata.json"
+  },
+  {
+    "bill_id": "SB43",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:02:23.957147Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB43/metadata.json"
+  },
+  {
+    "bill_id": "SB44",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:10:53.454298Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB44/metadata.json"
+  },
+  {
+    "bill_id": "SB45",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:43:14.915659Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB45/metadata.json"
+  },
+  {
+    "bill_id": "SB5",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:10:15.906403Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB5/metadata.json"
+  },
+  {
+    "bill_id": "SB6",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:47:58.939033Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB6/metadata.json"
+  },
+  {
+    "bill_id": "SB7",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:16:23.858274Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB7/metadata.json"
+  },
+  {
+    "bill_id": "SB8",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T15:00:12.376055Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB8/metadata.json"
+  },
+  {
+    "bill_id": "SB9",
+    "reason": "download_failed",
+    "checked_at": "2026-12-25T14:54:38.006712Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SB9/metadata.json"
+  },
+  {
+    "bill_id": "SCR1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:17:30.313881Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SCR1/metadata.json"
+  },
+  {
+    "bill_id": "SCR2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:51:53.141760Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SCR2/metadata.json"
+  },
+  {
+    "bill_id": "SCR3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-27T14:27:50.554626Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SCR3/metadata.json"
+  },
+  {
+    "bill_id": "SR1",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:52:36.263491Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR1/metadata.json"
+  },
+  {
+    "bill_id": "SR2",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:11:42.610164Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR2/metadata.json"
+  },
+  {
+    "bill_id": "SR3",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:06:43.297642Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR3/metadata.json"
+  },
+  {
+    "bill_id": "SR4",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:12:22.563948Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR4/metadata.json"
+  },
+  {
+    "bill_id": "SR5",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:00:51.003316Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR5/metadata.json"
+  },
+  {
+    "bill_id": "SR6",
+    "reason": "download_failed",
+    "checked_at": "2026-12-21T17:28:28.473781Z",
+    "metadata_file": "country:us/state:ca/sessions/20272028/bills/SR6/metadata.json"
   }
 ]

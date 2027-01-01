@@ -107,6 +107,7 @@
       "reason": "download_failed",
       "checked_at": "2026-12-28T17:42:19.045189Z",
       "from_logs_update": "2026-12-28T17:41:47Z"
-    }
+    },
+    "substance_rebuild": "ca/20272028:2027-01-01-ca-map-text"
   }
 }
